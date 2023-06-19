@@ -40,7 +40,6 @@ npm-debug.log
 # Visual Studio Code
 .settings/launch.json
 .vs
-.vscode
 .history
 
 # yarn
@@ -53,3 +52,4 @@ pnpm-debug.log
 
 # Output of 'npm pack'
 *.tgz
+config.bat
